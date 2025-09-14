@@ -1,0 +1,53 @@
+﻿@model Task_Applcation_2.Models.Student_Model
+@{
+	var allsubjets = ViewBag.Allsubjects as List<Task_Applcation_2.Models.Subject_Model>;
+}
+<h2>Create Student</h2>
+<form asp-action="Edit" method="post">
+	@Html.AntiForgeryToken()
+	<input type="hidden" asp-for="StudentId" />
+	<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+	<div class="row">
+		<div class="col-md-3">
+			<label asp-for="StudentName"></label>
+			<input asp-for="StudentName" class="form-control" />
+			@Html.ValidationMessageFor(m => m.StudentName, "", new { @class = "text-danger" })
+		</div>
+		<div class="col-md-3">
+			<label asp-for="Email"></label>
+			<input asp-for="Email" class="form-control" />
+			@Html.ValidationMessageFor(m => m.Email, "", new { @class = "text-danger" })
+		</div>
+		<div class="col-md-3">
+			<label asp-for="Address"></label>
+			<input asp-for="Address" class="form-control" />
+			@Html.ValidationMessageFor(m => m.Address, "", new { @class = "text-danger" })
+		</div>
+		<div class="col-md-3">
+			<label asp-for="Gender"></label>
+			<select asp-for="Gender" class="form-control">
+				<option value=" ">-----Select Gender-----</option>
+				<option>Male</option>
+				<option>Female</option>
+				<option>Other</option>
+			</select>
+		</div>
+	</div>
+	<div>
+		<label>Subjects</label><br />
+		@if (allsubjets != null)
+		{
+			var selectedIds = Model.StudentSubjects.Select(ss => ss.SubjectId).ToList();
+			foreach (var sub in allsubjets)
+			{
+				<input type="checkbox"
+					   name="SelectedSubjectIds"
+					   value="@sub.SubjectId"
+				@(selectedIds.Contains(sub.SubjectId) ? "checked" : "") /> @sub.SubjectName <br />
+			}
+		}
+
+	</div>
+	<br />
+	<button type="submit" class="btn btn-primary">Submit</button>
+</form>

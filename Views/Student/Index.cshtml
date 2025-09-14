@@ -1,0 +1,24 @@
+﻿@model IEnumerable<Task_Applcation_2.Models.Student_With_Subject_View_Model> 
+@Html.ActionLink("Add","Create","Student",null,new {@class = "btn btn-success"})
+<table class="table table-bordered">
+	<tr>
+		<th>StudentName</th>
+		<th>Email</th>
+		<th>Gender</th>
+		<th>Address</th>
+		<th>Subjests</th>
+		<th>Delete</th>
+	</tr>
+	@foreach(var item in Model)
+	{
+		<tr>
+			<td>@item.StudentName</td>
+			<td>@item.Email</td>
+			<th>@item.Gender</th>
+			<th>@item.Address</th>
+			<th>@string.Join(",",item.Subjects)</th>
+			<td>@Html.ActionLink("Delete","Delete",new {id = item.StudentId},new {@class = "btn btn-danger"})</td>
+			<td>@Html.ActionLink("Edit","Edit",new {id = item.StudentId},new {@class = "btn btn-success"})</td>
+		</tr>
+	}
+</table>

@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|d:\\cds\\student_migration_ef_core_task\\task_app_migration_2\\task_applcation_2\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|solutionrelative:views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|d:\\cds\\student_migration_ef_core_task\\task_app_migration_2\\task_applcation_2\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|solutionrelative:views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|d:\\cds\\student_migration_ef_core_task\\task_app_migration_2\\task_applcation_2\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|solutionrelative:views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|d:\\cds\\student_migration_ef_core_task\\task_app_migration_2\\task_applcation_2\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|solutionrelative:controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|d:\\cds\\student_migration_ef_core_task\\task_app_migration_2\\task_applcation_2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|d:\\cds\\student_migration_ef_core_task\\task_app_migration_2\\task_applcation_2\\models\\student_with_subject_view_model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|solutionrelative:models\\student_with_subject_view_model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|d:\\cds\\student_migration_ef_core_task\\task_app_migration_2\\task_applcation_2\\models\\student_model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|solutionrelative:models\\student_model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|d:\\cds\\student_migration_ef_core_task\\task_app_migration_2\\task_applcation_2\\models\\subject_model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|solutionrelative:models\\subject_model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|d:\\cds\\student_migration_ef_core_task\\task_app_migration_2\\task_applcation_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|d:\\cds\\student_migration_ef_core_task\\task_app_migration_2\\task_applcation_2\\data\\stud_context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|solutionrelative:data\\stud_context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|d:\\cds\\student_migration_ef_core_task\\task_app_migration_2\\task_applcation_2\\models\\studentregistration_model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|solutionrelative:models\\studentregistration_model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|d:\\cds\\student_migration_ef_core_task\\task_app_migration_2\\task_applcation_2\\migrations\\20250914112847_studsub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{125D2A06-E713-4878-8629-2C1DA396EA21}|Task_Applcation_2.csproj|solutionrelative:migrations\\20250914112847_studsub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Views\\Student\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Edit.cshtml",
+              "ToolTip": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Views\\Student\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Student\\Edit.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-14T11:56:42.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20250914112847_StudSub.cs",
+              "DocumentMoniker": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Migrations\\20250914112847_StudSub.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250914112847_StudSub.cs",
+              "ToolTip": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Migrations\\20250914112847_StudSub.cs",
+              "RelativeToolTip": "Migrations\\20250914112847_StudSub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T11:28:48.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Index.cshtml",
+              "ToolTip": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAMwAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-14T11:22:43.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Views\\Student\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Create.cshtml",
+              "ToolTip": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Views\\Student\\Create.cshtml",
+              "RelativeToolTip": "Views\\Student\\Create.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAmwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-14T11:09:36.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentController.cs",
+              "ToolTip": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Controllers\\StudentController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAiwFUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T10:59:19.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Student_Model.cs",
+              "DocumentMoniker": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Models\\Student_Model.cs",
+              "RelativeDocumentMoniker": "Models\\Student_Model.cs",
+              "ToolTip": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Models\\Student_Model.cs",
+              "RelativeToolTip": "Models\\Student_Model.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T10:43:55.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Subject_Model.cs",
+              "DocumentMoniker": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Models\\Subject_Model.cs",
+              "RelativeDocumentMoniker": "Models\\Subject_Model.cs",
+              "ToolTip": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Models\\Subject_Model.cs",
+              "RelativeToolTip": "Models\\Subject_Model.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T10:45:50.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-14T10:55:13.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T10:57:40.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Student_With_Subject_View_Model.cs",
+              "DocumentMoniker": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Models\\Student_With_Subject_View_Model.cs",
+              "RelativeDocumentMoniker": "Models\\Student_With_Subject_View_Model.cs",
+              "ToolTip": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Models\\Student_With_Subject_View_Model.cs",
+              "RelativeToolTip": "Models\\Student_With_Subject_View_Model.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T10:50:34.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Stud_Context.cs",
+              "DocumentMoniker": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Data\\Stud_Context.cs",
+              "RelativeDocumentMoniker": "Data\\Stud_Context.cs",
+              "ToolTip": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Data\\Stud_Context.cs",
+              "RelativeToolTip": "Data\\Stud_Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T10:52:16.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudentRegistration_Model.cs",
+              "DocumentMoniker": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Models\\StudentRegistration_Model.cs",
+              "RelativeDocumentMoniker": "Models\\StudentRegistration_Model.cs",
+              "ToolTip": "D:\\CDS\\Student_Migration_EF_Core_Task\\Task_App_Migration_2\\Task_Applcation_2\\Models\\StudentRegistration_Model.cs",
+              "RelativeToolTip": "Models\\StudentRegistration_Model.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T10:46:50.377Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
